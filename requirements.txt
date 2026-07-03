@@ -1,0 +1,8 @@
+# Only needed to REGENERATE data (scripts/*.py). Viewing the map needs just a browser + Python stdlib.
+geopandas>=1.0
+shapely>=2.0
+pandas>=2.0
+pyarrow>=14
+psycopg2-binary>=2.9
+python-dotenv>=1.0
+requests>=2.28

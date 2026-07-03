@@ -1,0 +1,7 @@
+# secrets & OS/editor cruft — never commit these
+.env
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
